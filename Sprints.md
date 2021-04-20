@@ -40,7 +40,7 @@ After adding priority to all user stories on JIRA, the scrum master informed the
 
 Before commencing ending this sprint and commencing with the real bulk of the project, there was some further set up required in form of designing and creating the database schema, an entity relationship diagram shown below:
 
-![ERD Diagram of Database Schema](https://i.imgur.com/sJNq2MC.png)
+![ERD Diagram of Database Schema](../../raw/master/src/main/resources/static/images/one-to-one-tracker-erd.png)
 
 Interfaces for services were also created so that development could ensue without relying on certain being implemented, thus reducing bottlenecks. In regards to the view, Mock ups were designed for the login, home page, and feedback form in different variations, these presented to the client to make sure they were happy and make tweaks before creating into html.
 
